@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Requerimientos funcionales</span></h1>
+
 ID | Módulo | Requerimiento | Descripción
 -- | -- | -- | --
 RQ01 | Jugador | Movimiento horizontal | El jugador puede moverse hacia la izquierda y hacia la derecha utilizando el teclado.
