@@ -1,1 +1,1 @@
-<img width="1080" height="1536" alt="diagrama clase juego (1)" src="https://github.com/user-attachments/assets/631a840a-55cc-4305-a9b8-0ecf5a951da7" />
+<img width="1080" height="1536" alt="diagrama clase juego coregido" src="https://github.com/user-attachments/assets/b6b54822-c31e-4b97-be43-855b4be19140" />
