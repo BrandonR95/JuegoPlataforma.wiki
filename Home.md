@@ -5,8 +5,11 @@ Sera un juego de plataforma en 2D, inspirado en la saga METRO, eso quiere decir 
 Componentes tecnicos
 
 Lenguaje Java
+
 JDK 21
+
 maven 3.2
+
 Desarrollado por: Brandon Sneyder Ramirez Guerrero
 
 Asesorado por: Vinni
